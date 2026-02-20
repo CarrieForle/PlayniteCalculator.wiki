@@ -1,5 +1,3 @@
-[tl;dr jump to the examples](#Examples)
-
 ### Table of Contents
 - [Placeholders](#Placeholders)
 - [Examples](#Examples)
